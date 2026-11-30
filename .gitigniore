@@ -1,0 +1,21 @@
+# Von den Notebooks erzeugte Daten (synthetisch, lassen sich neu generieren)
+*.xlsx
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Persönliche Dateien (z. B. Dienstpläne, Screenshots) niemals einchecken
+*.png
+*.jpg
+*.jpeg
